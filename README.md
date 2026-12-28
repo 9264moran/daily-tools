@@ -18,4 +18,4 @@
 
 ## 许可
 
-各工具仓库各自的 LICENSE 为准（FanLite 为 GPL-3.0，上游 FanBar）。
+各工具仓库以各自的 LICENSE 为准（FanLite 为 GPL-3.0）。
